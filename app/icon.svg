@@ -1,0 +1,8 @@
+<svg width="32" height="32" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2005/svg">
+  <!-- Left leg of N in deep corporate navy -->
+  <path d="M25 80 V25" stroke="#002D72" stroke-width="14" stroke-linecap="round" />
+  <!-- Diagonal and right leg of N shooting up in electric blue -->
+  <path d="M25 28 L65 77 V15" stroke="#2563eb" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Upward arrow head -->
+  <path d="M48 30 L65 15 L82 30" stroke="#2563eb" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
